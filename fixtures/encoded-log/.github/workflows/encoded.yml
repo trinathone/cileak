@@ -1,0 +1,15 @@
+name: encoded-log
+on:
+  push:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Debug credentials
+        env:
+          AWS_KEY: ${{ secrets.AWS_KEY }}
+          AWS_SECRET: ${{ secrets.AWS_SECRET }}
+        run: |
+          echo "$AWS_KEY" | xxd -p
+          ENC=$(echo "$AWS_SECRET" | base64)
+          echo "$ENC"

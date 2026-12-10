@@ -1,0 +1,11 @@
+name: benign-encoder
+on:
+  push:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Encode commit SHA
+        run: |
+          ENC=$(echo "${{ github.sha }}" | base64)
+          echo "$ENC"

