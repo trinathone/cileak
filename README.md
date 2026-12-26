@@ -134,6 +134,12 @@ python3 -m unittest discover -s tests
 - A plain print of an OIDC token to the log is out of scope for Day 1.
 - No GitHub API and no auto-fix.
 
+## Related
+
+- [envreach](https://github.com/trinathone/envreach): joins workflow triggers to deployment environment protection rules, so an environment with no branch rule or reviewers cannot be reached from a throwaway branch.
+- [gateword](https://github.com/trinathone/gateword): finds workflow authorization gates keyed on attacker-controlled words.
+- [laneclash](https://github.com/trinathone/laneclash): finds GitHub Actions concurrency groups that cancel each other across workflows.
+
 ## License
 
 MIT
