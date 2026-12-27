@@ -139,6 +139,7 @@ python3 -m unittest discover -s tests
 - [envreach](https://github.com/trinathone/envreach): joins workflow triggers to deployment environment protection rules, so an environment with no branch rule or reviewers cannot be reached from a throwaway branch.
 - [gateword](https://github.com/trinathone/gateword): finds workflow authorization gates keyed on attacker-controlled words.
 - [laneclash](https://github.com/trinathone/laneclash): finds GitHub Actions concurrency groups that cancel each other across workflows.
+- [runchain](https://github.com/trinathone/runchain): joins a workflow_run consumer to the workflow that feeds it and flags artifact values steering a checkout or shell in a job that holds secrets.
 
 ## License
 
